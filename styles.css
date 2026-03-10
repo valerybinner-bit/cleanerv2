@@ -1,0 +1,72 @@
+/* Основная палитра */
+:root {
+    --primary-green-light: #8DC63F;
+    --primary-green-dark: #3D8B3E;
+    --accent-blue: #4CAF50;
+    --bg-gradient-start: var(--primary-green-light);
+    --bg-gradient-end: var(--primary-green-dark);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-image: linear-gradient(to right top, var(--bg-gradient-start), var(--bg-gradient-end));
+    color: #fff;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+.container {
+    max-width: 800px;
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, .05); /* полупрозрачная подложка */
+    backdrop-filter: blur(10px); /* мягкий эффект размытия фона */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+section#content article {
+    line-height: 1.6;
+    font-size: 18px;
+    color: inherit;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-top: 2rem;
+    border-bottom: 2px solid var(--accent-blue);
+    padding-bottom: 0.5rem;
+}
+
+a {
+    color: var(--accent-blue);
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+a:hover {
+    transform: scale(1.05);
+    color: #ffffff;
+    text-shadow: 0 0 10px var(--accent-blue);
+}
+
+footer small {
+    display: block;
+    text-align: center;
+    opacity: 0.7;
+    margin-top: 2rem;
+}
